@@ -1,0 +1,38 @@
+echo "# Student-Management-System" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/sivuyisendamase793-alt/Student-Management-System.git
+git push -u origin main
+
+student_set = set()
+
+def studentDetails():
+fullname=input("Enter Student Fullname :") student_id=input("Enter Student Num : ")
+module = input("Enter Course Module : ")
+mark = input("Enter Module Mark : ")
+record = (fullname, student_id, module, mark)
+return record
+
+while True:
+   x = studentDetails()
+   student_set.add (x)
+
+  more=input"Add More students? y/n: "). LowerC)
+  if more=='n':
+     break
+
+print("ALL Students ")
+print (student_set)
+
+#removing student
+stuid=input("Enter the student num to be removed : ") 
+student_set={rec for rec in student_set if rec[1]!=stuid} 
+for rec in student_set:
+    print(rec)
+
+mark1=int("Enter the threshold mark : "))
+for rec in student_set:
+    if rec[3]>mark1:
+       print(rec)
